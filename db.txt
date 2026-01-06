@@ -1,0 +1,4 @@
+ $servername = "sql208.yzz.me";
+ $username = "yzzme_40834993";
+ $password = "zWMaHKkT1i8J";
+ $dbname = "yzzme_40834993_alulur_depo";
